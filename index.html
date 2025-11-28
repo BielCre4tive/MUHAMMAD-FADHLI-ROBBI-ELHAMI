@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fadhli — OneUI Style Portfolio</title>
+  <meta name="description" content="Portfolio dengan UI ala OneUI Samsung — playful, glassy, dan responsif" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div id="city-background">
+    <div id="layer1"></div>
+    </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo"><i class="ri-apps-2-fill"></i></div>
+      <div>
+        <h1>Muhammad Fadhli</h1>
+        <p>Pelajar aktif</p>
+      </div>
+    </div>
+    
+    <div class="top-actions">
+      <input class="search" placeholder="Search on device... (try: projects)" />
+      <div class="quick-btn icon-btn" id="notifBtn"><i class="ri-notification-3-line"></i></div>
+      <div class="quick-btn icon-btn" id="settingsBtn"><i class="ri-settings-3-line"></i></div>
+      <div class="quick-btn profile-btn" id="profileBtn"> <img src="asset/M.fadhli UwU.png" alt="avatar"> </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="screen fade-in">
+      <h2 class="welcome-text">Welcome.</h2>
+
+      <div class="hero-card">
+        <div class="hero-screenshot" aria-hidden>
+          <img src="asset/M.fadhli UwU.png" alt="profile" style="width:140px;height:140px;border-radius:12px;object-fit:cover;"> 
+        </div>
+        <div class="hero-meta">
+          <h2>Hallo, saya Muhammad Fadhli</h2>
+          <p class="muted">Saya membuat antarmuka web yang interaktif, fokus pada pengalaman pengguna, dan estetika modern ala OneUI.</p>
+          <div class="hero-actions">
+            <button class="btn primary" id="openResume">Open Resume</button>
+            <button class="btn" id="downloadCv">Download CV</button>
+          </div>
+        </div>
+      </div>
+
+      <hr style="margin:18px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+      <div class="apps">
+        <div class="app" tabindex="0" data-app="projects">
+          <div class="icon"><i class="ri-folder-open-fill"></i></div>
+          <div class="label">Projects</div>
+        </div>
+        <div class="app" tabindex="0" data-app="work">
+          <div class="icon"><i class="ri-briefcase-4-fill"></i></div>
+          <div class="label">Work</div>
+        </div>
+        <div class="app" tabindex="0" data-app="contact">
+          <div class="icon"><i class="ri-mail-fill"></i></div>
+          <div class="label">Contact</div>
+        </div>
+      </div>
+      
+      <div class="section-card">
+          <h3>Spesialisasi & Keahlian</h3>
+          <p class="muted small">Fokus pada frontend modern, UX/UI, dan performance.</p>
+          
+          <div class="skills-grid" style="margin-top: 16px;">
+              <div class="skill-item">
+                  <i class="ri-code-s-slash-line"></i>
+                  <h4>Frontend Development</h4>
+                  <p class="small muted">Membangun antarmuka pengguna yang interaktif dan responsif menggunakan teknologi terbaru.</p>
+              </div>
+              <div class="skill-item">
+                  <i class="ri-palette-line"></i>
+                  <h4>UI/UX Design</h4>
+                  <p class="small muted">Mengubah ide menjadi prototipe yang intuitif dengan fokus pada estetika dan kemudahan navigasi.</p>
+              </div>
+              <div class="skill-item">
+                  <i class="ri-rocket-line"></i>
+                  <h4>Performance Optimization</h4>
+                  <p class="small muted">Memastikan website loading cepat dan berjalan mulus di berbagai perangkat.</p>
+              </div>
+          </div>
+      </div>
+    </section>
+
+    <aside class="widgets">
+      <div class="widget fade-in" style="animation-delay:.06s">
+        <h3>Mari Kenali Lebih Dekat</h3>
+        <div class="small muted" style="margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+            <div class="row-info">
+                <span class="label-info">Status:</span>
+                <span class="value-info">Pelajar Aktif</span>
+            </div>
+            <div class="row-info">
+                <span class="label-info">Lokasi:</span>
+                <span class="value-info">Indonesia</span>
+            </div>
+            <div class="row-info">
+                <span class="label-info">Hobi:</span>
+                <span class="value-info">Design UI, Coding, Gaming</span>
+            </div>
+            <div class="row-info">
+                <span class="label-info">Moto:</span>
+                <span class="value-info">Always learning.</span>
+            </div>
+        </div>
+      </div>
+      <div class="widget fade-in" style="animation-delay:.24s">
+        <h3>My Stack</h3>
+        <div class="skills-list" style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px">
+            <div class="chip">HTML</div>
+            <div class="chip">CSS</div>
+            <div class="chip">JavaScript</div>
+            <div class="chip">React</div>
+            <div class="chip">Git</div>
+        </div>
+        <div class="small muted" style="margin-top:8px">Focused on modern web & UI/UX development.</div>
+        <h3>Quick Stats</h3>
+        <div class="row" style="margin-top:12px;align-items:center">
+          <div class="ring" id="ring1">
+            <svg viewBox="0 0 100 100"><defs></defs>
+              <circle cx="50" cy="50" r="44" stroke="rgba(255,255,255,0.06)" stroke-width="8" fill="none"></circle>
+              <circle id="ringProgress" cx="50" cy="50" r="44" stroke="url(#grad)" stroke-width="8" stroke-dasharray="276" stroke-dashoffset="70" stroke-linecap="round" fill="none"></circle>
+              <defs><linearGradient id="grad" x1="0" x2="1"><stop offset="0" stop-color="#00b0ff"/><stop offset="1" stop-color="#00ff88"/></linearGradient></defs>
+            </svg>
+            <div class="num">Exprnc</div>
+          </div>
+          <div>
+            <div class="small muted">Experience</div>
+            <div style="font-weight:700">Web & UI</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="widget fade-in" style="animation-delay:.12s">
+        <h3>Recent</h3>
+        <div class="small muted" style="margin-top:8px">- Built interactive portfolio prototype
+        <br>- Animated profile loader
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <div class="chip">HTML</div>
+          <div class="chip">CSS</div>
+          <div class="chip">JS</div>
+        </div>
+      </div>
+
+      <div class="widget fade-in" style="animation-delay:.18s">
+        <h3>Theme</h3>
+        <div class="small muted" style="margin-top:8px">OneUI inspired — glassmorphism & soft neon</div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="dock" role="navigation" aria-label="dock">
+    <div class="dock-app" title="Home"><i class="ri-home-4-line"></i></div>
+    <div class="dock-app" title="Projects"><i class="ri-folder-open-line"></i></div>
+    <div class="dock-app" title="Contact"><i class="ri-mail-line"></i></div>
+    <div class="dock-app" title="Settings"><i class="ri-settings-3-line"></i></div>
+  </div>
+
+  <div class="modal-backdrop" id="projectsModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="title"><i class="ri-folder-open-fill"></i> My Projects</h3>
+        <div class="quick-btn close-btn icon-btn" id="closeProjectsModal"><i class="ri-close-line"></i></div>
+      </div>
+      <div class="modal-body">
+        <div class="project-item">
+          <div class="meta">
+            <h4>OneUI Portfolio (Current)</h4>
+            <p class="muted">Desain portofolio ini sendiri, menggunakan HTML, CSS (Glassmorphism & Neon), dan sedikit JavaScript murni.</p>
+          </div>
+          <div class="actions">
+            <button class="btn">View Source</button>
+            <button class="btn primary">Live Demo</button>
+          </div>
+        </div>
+        
+        <div class="project-item" style="margin-top:16px;">
+          <div class="meta">
+            <h4>Landing Page E-Commerce</h4>
+            <p class="muted">Responsif dan cepat, fokus pada konversi pengguna. Dibuat menggunakan React dan Tailwind CSS.</p>
+          </div>
+          <div class="actions">
+            <button class="btn">View Source</button>
+            <button class="btn primary">Live Demo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="modal-backdrop" id="contactModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="title"><i class="ri-mail-fill"></i> Get in Touch</h3>
+        <div class="quick-btn close-btn icon-btn" id="closeContactModal"><i class="ri-close-line"></i></div>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="project-item">
+            <div class="meta">
+              <h4>Email</h4>
+              <p class="muted">muhammad.fadhli@example.com</p>
+            </div>
+            <div class="actions">
+              <a href="mailto:muhammad.fadhli@example.com" class="btn primary">Send Email</a>
+            </div>
+          </div>
+          <div class="project-item">
+            <div class="meta">
+              <h4>LinkedIn</h4>
+              <p class="muted">/in/muhammadfadhli-dev</p>
+            </div>
+            <div class="actions">
+              <a href="#" target="_blank" class="btn primary">View Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="settingsModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="title"><i class="ri-settings-3-fill"></i> Settings</h3>
+          <div class="quick-btn close-btn icon-btn" id="closeSettingsModal"><i class="ri-close-line"></i></div>
+        </div>
+        <div class="modal-body">
+          
+          <div class="section-card" style="padding:14px; margin-top:0; background: none; border: none; box-shadow: none;">
+              <h3>Appearance</h3>
+              <div class="small muted" style="margin-bottom:12px;">Customize the look and feel of your portfolio.</div>
+              
+              <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.03); padding-top:12px;">
+                  <span style="font-weight:600;">Dark/Light Mode</span>
+                  <div class="switch-container">
+                      <label class="switch">
+                          <input type="checkbox" id="themeToggle">
+                          <span class="slider"></span>
+                      </label>
+                      <span class="small" id="themeLabel" style="display:none;"></span>
+                  </div>
+              </div>
+          </div>
+          
+        </div>
+      </div>
+  </div>
+  <audio id="hoverSound" src="asset/hover.mp3" preload="auto"></audio>
+  
+  <script>
+    const ring = document.getElementById('ringProgress');
+    let offset = 70;
+    
+    // VARIABEL AUDIO BARU
+    const hoverAudio = document.getElementById('hoverSound'); 
+
+    // VARIABEL MODAL
+    const projectsModal = document.getElementById('projectsModal');
+    const closeProjectsBtn = document.getElementById('closeProjectsModal'); 
+    const contactModal = document.getElementById('contactModal');
+    const closeContactBtn = document.getElementById('closeContactModal');
+    const settingsModal = document.getElementById('settingsModal'); 
+    const closeSettingsBtn = document.getElementById('closeSettingsModal'); 
+    
+    // VARIABEL TOMBOL TOPBAR
+    const settingsTopBtn = document.getElementById('settingsBtn'); 
+    
+    // VARIABEL TEMA
+    const themeToggle = document.getElementById('themeToggle');
+    const body = document.body;
+    const themeLabel = document.getElementById('themeLabel'); 
+
+    // FUNGSI UNTUK MEMUTAR SUARA HOVER
+    function playHoverSound() {
+        if (hoverAudio) {
+            hoverAudio.currentTime = 0; 
+            hoverAudio.play().catch(e => {}); 
+        }
+    }
+
+    // FUNGSI MODAL PROJECTS
+    function openProjectsModal() {
+        projectsModal.classList.add('open');
+    }
+    function closeProjectsModal() {
+        projectsModal.classList.remove('open');
+    }
+
+    // FUNGSI MODAL CONTACT
+    function openContactModal() {
+        contactModal.classList.add('open');
+    }
+    function closeContactModal() {
+        contactModal.classList.remove('open');
+    }
+
+    // FUNGSI MODAL SETTINGS
+    function openSettingsModal() {
+        settingsModal.classList.add('open');
+    }
+    function closeSettingsModal() {
+        settingsModal.classList.remove('open');
+    }
+
+    // FUNGSI UNTUK TEMA (UTAMA)
+    function applyTheme(isLight) {
+        if (isLight) {
+            body.classList.add('light-mode');
+            localStorage.setItem('theme', 'light');
+            themeLabel.textContent = 'Light Mode';
+        } else {
+            body.classList.remove('light-mode');
+            localStorage.setItem('theme', 'dark');
+            themeLabel.textContent = 'Dark Mode';
+        }
+        const cityBg = document.getElementById('city-background');
+        if (isLight) {
+            cityBg.style.opacity = '0.3'; 
+        } else {
+            cityBg.style.opacity = '0.6'; 
+        }
+    }
+
+    // 1. Muat preferensi & Pasang Listener saat halaman dimuat
+    document.addEventListener('DOMContentLoaded', () => {
+        // Muat Tema
+        const savedTheme = localStorage.getItem('theme') || 'dark'; 
+        const isLight = savedTheme === 'light';
+
+        applyTheme(isLight);
+        if (themeToggle) {
+             themeToggle.checked = isLight; 
+        }
+
+        // Pasang Listener Audio Hover
+        
+        // a. Tombol Topbar (.quick-btn)
+        document.querySelectorAll('.quick-btn').forEach(button => {
+            if (!button.classList.contains('profile-btn')) { 
+                button.addEventListener('mouseover', playHoverSound);
+            }
+        });
+
+        // b. Aplikasi Dock (.dock-app)
+        document.querySelectorAll('.dock-app').forEach(app => {
+            app.addEventListener('mouseover', playHoverSound);
+        });
+
+        // c. Aplikasi Utama (.app)
+        document.querySelectorAll('.app').forEach(app => {
+            app.addEventListener('mouseover', playHoverSound);
+        });
+        
+        // d. Tombol Aksi Hero Card (.btn)
+        document.querySelectorAll('.hero-card .btn').forEach(button => {
+            button.addEventListener('mouseover', playHoverSound);
+        });
+        
+        // e. Item Projects (.project-item)
+        document.querySelectorAll('.project-item').forEach(item => {
+            item.addEventListener('mouseover', playHoverSound);
+        });
+    });
+
+    // 2. Listener untuk Apps (Projects, Work, Contact)
+    document.querySelectorAll('.app').forEach(el=>{
+      el.addEventListener('click', ()=>{
+        const app = el.dataset.app;
+        el.animate([{transform:'translateY(0)'},{transform:'translateY(-10px)'},{transform:'translateY(0)'}],{duration:420,easing:'cubic-bezier(.2,.9,.3,1)'});
+        if(app==='projects') openProjectsModal(); 
+        if(app==='contact') openContactModal(); 
+      })
+    })
+
+    // 3. Listener untuk Toggle Tema di Modal Settings
+    if (themeToggle) {
+        themeToggle.addEventListener('change', () => {
+            applyTheme(themeToggle.checked);
+        });
+    }
+
+    // 4. Listener Tombol Settings (Topbar dan Dock)
+    settingsTopBtn.addEventListener('click', openSettingsModal); 
+    document.querySelectorAll('.dock-app')[3].addEventListener('click', openSettingsModal); 
+    
+    // 5. Dock Projects & Contact Listener
+    document.querySelectorAll('.dock-app')[1].addEventListener('click', openProjectsModal);
+    document.querySelectorAll('.dock-app')[2].addEventListener('click', openContactModal);
+    
+    // 6. Tutup Modal Listener Projects
+    closeProjectsBtn.addEventListener('click', closeProjectsModal);
+    projectsModal.addEventListener('click', (e) => {
+        if (e.target === projectsModal) {
+            closeProjectsModal();
+        }
+    });
+    
+    // 7. Tutup Modal Listener Contact
+    closeContactBtn.addEventListener('click', closeContactModal);
+    contactModal.addEventListener('click', (e) => {
+        if (e.target === contactModal) {
+            closeContactModal();
+        }
+    });
+
+    // 8. Tutup Modal Listener Settings
+    closeSettingsBtn.addEventListener('click', closeSettingsModal);
+    settingsModal.addEventListener('click', (e) => {
+        if (e.target === settingsModal) {
+            closeSettingsModal();
+        }
+    });
+
+    // 9. Animasi Ring
+    function animateRing(){
+      offset -= 0.8;
+      if(offset<0) offset = 276;
+      ring.setAttribute('stroke-dashoffset', offset);
+      requestAnimationFrame(animateRing);
+    }
+    requestAnimationFrame(animateRing);
+
+    // 10. Notifikasi (Placeholder)
+    document.getElementById('notifBtn').addEventListener('click', ()=>{
+      const b = document.getElementById('notifBtn');
+      b.animate([{transform:'translateY(0)'},{transform:'translateY(-6px)'},{transform:'translateY(0)'}],{duration:360});
+      alert('No new notifications — ini placeholder.');
+    })
+
+    // 11. Download CV
+    document.getElementById('downloadCv').addEventListener('click', ()=>{
+      const a = document.createElement('a'); a.href='#'; a.download='Fadhli-CV.pdf'; document.body.appendChild(a); a.click(); a.remove();
+    })
+
+    // 12. Shortcut Search
+    document.addEventListener('keydown', e=>{ if(e.key==='/' ) document.querySelector('.search').focus(); })
+  </script>
+</body>
+</html>
